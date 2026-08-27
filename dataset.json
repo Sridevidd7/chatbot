@@ -1,0 +1,1037 @@
+[
+  {
+    "id": "tc_01",
+    "input_text": "Yaar, bank account activate karne ke liye kya documentation lagegi?",
+    "input_language": "Mixed",
+    "expected_meaning_in_english": "Friend, what documents are required to activate the bank account?",
+    "category": "mixed_language",
+    "difficulty_level": "medium",
+    "intent": "activate_bank_account",
+    "keywords": ["documents", "activate", "bank", "account"],
+    "acceptable_variations": [
+      "What papers do I need to enable my bank account?",
+      "Which documents are required for bank account activation?",
+      "Please tell me the documents needed to open or activate a bank account."
+    ]
+  },
+  {
+    "id": "tc_02",
+    "input_text": "Nanna register number enter madidre system lock aagthide.",
+    "input_language": "Mixed",
+    "expected_meaning_in_english": "The system gets locked when I enter my registration number.",
+    "category": "mixed_language",
+    "difficulty_level": "medium",
+    "intent": "report_system_lock",
+    "keywords": ["system", "lock", "register", "number"],
+    "acceptable_variations": [
+      "Entering my registration number locks the system.",
+      "The system is locked after I input my register number.",
+      "My system gets locked whenever I type my registration number."
+    ]
+  },
+  {
+    "id": "tc_03",
+    "input_text": "Mera payment status pending dikha raha hai, ticket raise kaise karu?",
+    "input_language": "Mixed",
+    "expected_meaning_in_english": "My payment status is showing as pending, how do I raise a support ticket?",
+    "category": "mixed_language",
+    "difficulty_level": "easy",
+    "intent": "raise_support_ticket",
+    "keywords": ["payment", "pending", "ticket", "raise"],
+    "acceptable_variations": [
+      "How do I file a ticket for a pending payment status?",
+      "My transaction is pending, how can I raise a ticket?",
+      "What is the procedure to open a ticket for pending payments?"
+    ]
+  },
+  {
+    "id": "tc_04",
+    "input_text": "Government scheme apply madoke yaav official site open madbeku?",
+    "input_language": "Mixed",
+    "expected_meaning_in_english": "Which official website should I open to apply for the government scheme?",
+    "category": "mixed_language",
+    "difficulty_level": "medium",
+    "intent": "apply_government_scheme",
+    "keywords": ["government", "scheme", "apply", "website"],
+    "acceptable_variations": [
+      "Which official site should I visit to apply for the government scheme?",
+      "How do I access the official website to register for the government scheme?",
+      "What is the website for applying for the government schemes?"
+    ]
+  },
+  {
+    "id": "tc_05",
+    "input_text": "Maine application form submit kiya tha but error code 500 aa raha hai.",
+    "input_language": "Mixed",
+    "expected_meaning_in_english": "I had submitted the application form but I am receiving error code 500.",
+    "category": "mixed_language",
+    "difficulty_level": "easy",
+    "intent": "report_error_code",
+    "keywords": ["application", "submit", "error", "500"],
+    "acceptable_variations": [
+      "I got error 500 when submitting my application form.",
+      "The server returned a 500 error after I submitted the application.",
+      "I submitted the application but it shows error code 500."
+    ]
+  },
+  {
+    "id": "tc_06",
+    "input_text": "Aapka transaction status check karne ke liye please wait kijiye.",
+    "input_language": "Mixed",
+    "expected_meaning_in_english": "Please wait while we check your transaction status.",
+    "category": "mixed_language",
+    "difficulty_level": "easy",
+    "intent": "check_transaction_status",
+    "keywords": ["wait", "check", "transaction", "status"],
+    "acceptable_variations": [
+      "Kindly wait while we verify your transaction status.",
+      "Please hold on while we look up the status of your transaction.",
+      "We are checking your transaction status, please wait."
+    ]
+  },
+  {
+    "id": "tc_07",
+    "input_text": "Nimma account details verify maadalu call cut maadabedi.",
+    "input_language": "Mixed",
+    "expected_meaning_in_english": "Do not disconnect the call until your account details are verified.",
+    "category": "mixed_language",
+    "difficulty_level": "easy",
+    "intent": "verify_account_details",
+    "keywords": ["account", "details", "verify", "call", "disconnect"],
+    "acceptable_variations": [
+      "Please stay on the line while your account information is verified.",
+      "Do not cut the call during the account details verification process.",
+      "Keep the line open until we confirm your account details."
+    ]
+  },
+  {
+    "id": "tc_08",
+    "input_text": "Server down hai kya? Page properly load nahi ho raha.",
+    "input_language": "Mixed",
+    "expected_meaning_in_english": "Is the server down? The page is not loading properly.",
+    "category": "mixed_language",
+    "difficulty_level": "easy",
+    "intent": "report_server_down",
+    "keywords": ["server", "down", "page", "load"],
+    "acceptable_variations": [
+      "Is the server offline? The page isn't loading properly.",
+      "The website page is not loading, is there a server issue?",
+      "The page won't load, is the server currently down?"
+    ]
+  },
+  {
+    "id": "tc_09",
+    "input_text": "Aadhaar link maadadiddre pension stop aagutta?",
+    "input_language": "Mixed",
+    "expected_meaning_in_english": "Will the pension be stopped if the Aadhaar card is not linked?",
+    "category": "mixed_language",
+    "difficulty_level": "medium",
+    "intent": "link_aadhaar_pension",
+    "keywords": ["pension", "stop", "aadhaar", "linked"],
+    "acceptable_variations": [
+      "Will my pension stop if I do not link my Aadhaar card?",
+      "Will the pension payments be halted without linking Aadhaar?",
+      "Is linking Aadhaar mandatory to prevent pension stopping?"
+    ]
+  },
+  {
+    "id": "tc_10",
+    "input_text": "Tax return file karne ki last date extension होगी क्या?",
+    "input_language": "Mixed",
+    "expected_meaning_in_english": "Will there be an extension for the deadline to file tax returns?",
+    "category": "mixed_language",
+    "difficulty_level": "medium",
+    "intent": "extend_tax_deadline",
+    "keywords": ["extend", "deadline", "tax", "returns"],
+    "acceptable_variations": [
+      "Is the last date to file tax returns going to be extended?",
+      "Will they extend the deadline for filing taxes?",
+      "Will there be any extension for tax return submission?"
+    ]
+  },
+  {
+    "id": "tc_11",
+    "input_text": "Bhai, coding seekhne ke liye koi badhiya platform bata de.",
+    "input_language": "Mixed",
+    "expected_meaning_in_english": "Brother, suggest a good platform to learn coding.",
+    "category": "mixed_language",
+    "difficulty_level": "easy",
+    "intent": "recommend_coding_platform",
+    "keywords": ["coding", "platform", "learn", "brother"],
+    "acceptable_variations": [
+      "Can you recommend a good website to learn programming?",
+      "Tell me a great platform to learn coding, mate.",
+      "What is the best site for learning code?"
+    ]
+  },
+  {
+    "id": "tc_12",
+    "input_text": "Ee software updates install maadidre performance improve aagutta?",
+    "input_language": "Mixed",
+    "expected_meaning_in_english": "Will the performance improve if I install these software updates?",
+    "category": "mixed_language",
+    "difficulty_level": "easy",
+    "intent": "check_software_updates",
+    "keywords": ["software", "updates", "performance", "improve"],
+    "acceptable_variations": [
+      "Does installing these updates make the system perform better?",
+      "Will my device speed up after installing software updates?",
+      "Will the software updates improve performance?"
+    ]
+  },
+  {
+    "id": "tc_13",
+    "input_text": "Please provide the routing number and SWIFT code to initiate the international wire transfer.",
+    "input_language": "English",
+    "expected_meaning_in_english": "Please provide the routing number and SWIFT code to initiate the international wire transfer.",
+    "category": "domain_specific",
+    "difficulty_level": "hard",
+    "intent": "initiate_wire_transfer",
+    "keywords": ["routing", "swift", "wire", "transfer"],
+    "acceptable_variations": [
+      "To start the international wire transfer, please send the routing and SWIFT codes.",
+      "Provide the SWIFT code and routing number to begin the global bank transfer.",
+      "Please send the routing number and SWIFT code for the wire transfer."
+    ]
+  },
+  {
+    "id": "tc_14",
+    "input_text": "कृपया अपना स्थायी खाता संख्या (PAN) और पिछले तीन वर्षों का आयकर रिटर्न (ITR) जमा करें।",
+    "input_language": "Hindi",
+    "expected_meaning_in_english": "Please submit your Permanent Account Number (PAN) and Income Tax Returns (ITR) for the past three years.",
+    "category": "domain_specific",
+    "difficulty_level": "hard",
+    "intent": "submit_tax_documents",
+    "keywords": ["pan", "tax", "returns", "itr", "three", "years"],
+    "acceptable_variations": [
+      "Please upload your PAN card and the last three years of tax returns (ITR).",
+      "You need to send your PAN card number and ITR documents for the past three years.",
+      "Kindly submit your PAN and income tax returns of the last three years."
+    ]
+  },
+  {
+    "id": "tc_15",
+    "input_text": "ನಿಮ್ಮ ಉಳಿತಾಯ ಖಾತೆಯ ಕನಿಷ್ಠ ಬ್ಯಾಲೆನ್ಸ್ ನಿರ್ವಹಿಸದಿದ್ದರೆ ದಂಡ ವಿಧಿಸಲಾಗುತ್ತದೆ.",
+    "input_language": "Kannada",
+    "expected_meaning_in_english": "A penalty will be levied if you fail to maintain the minimum balance in your savings account.",
+    "category": "domain_specific",
+    "difficulty_level": "medium",
+    "intent": "check_minimum_balance",
+    "keywords": ["penalty", "fail", "minimum", "balance", "savings"],
+    "acceptable_variations": [
+      "You will be charged a penalty if you do not keep the minimum balance in your savings account.",
+      "A fine is charged for failing to maintain the savings account minimum balance.",
+      "Not maintaining the minimum balance in your savings account leads to a penalty fee."
+    ]
+  },
+  {
+    "id": "tc_16",
+    "input_text": "राष्ट्रीय खाद्य सुरक्षा अधिनियम के तहत सब्सिडी वाले खाद्यान्न के लिए कौन पात्र है?",
+    "input_language": "Hindi",
+    "expected_meaning_in_english": "Who is eligible for subsidized food grains under the National Food Security Act?",
+    "category": "domain_specific",
+    "difficulty_level": "hard",
+    "intent": "query_food_subsidy",
+    "keywords": ["eligible", "subsidized", "food", "grains", "act"],
+    "acceptable_variations": [
+      "Who qualifies for subsidized food grains under the National Food Security Act?",
+      "Which citizens are eligible for food grain subsidies under the Act?",
+      "Who is entitled to get subsidized grains under the food security act?"
+    ]
+  },
+  {
+    "id": "tc_17",
+    "input_text": "ಭೂ ದಾಖಲೆಗಳ ಪರಿಶೀಲನೆಗಾಗಿ ದಯವಿಟ್ಟು ಭೂಮಿ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಲಾಗಿನ್ ಮಾಡಿ.",
+    "input_language": "Kannada",
+    "expected_meaning_in_english": "Please log in to the Bhoomi portal for the verification of land records.",
+    "category": "domain_specific",
+    "difficulty_level": "hard",
+    "intent": "land_record_verification",
+    "keywords": ["bhoomi", "portal", "verify", "land", "records"],
+    "acceptable_variations": [
+      "Log in to the Bhoomi portal to verify your land records.",
+      "Please sign in to the Bhoomi portal to check your land documentation.",
+      "Access the Bhoomi website for verifying your land record files."
+    ]
+  },
+  {
+    "id": "tc_18",
+    "input_text": "The API endpoint returned a 403 Forbidden error due to expired OAuth tokens.",
+    "input_language": "English",
+    "expected_meaning_in_english": "The API endpoint returned a 403 Forbidden error due to expired OAuth tokens.",
+    "category": "domain_specific",
+    "difficulty_level": "hard",
+    "intent": "report_api_error",
+    "keywords": ["403", "forbidden", "oauth", "tokens", "expired"],
+    "acceptable_variations": [
+      "The server returned a 403 Forbidden error because the OAuth tokens expired.",
+      "Expired OAuth credentials caused a 403 Forbidden response on the API.",
+      "The API request failed with a 403 Forbidden status due to expired OAuth tokens."
+    ]
+  },
+  {
+    "id": "tc_19",
+    "input_text": "डेटाबेस में नया इंडेक्स बनाने से सर्च क्वेरी का निष्पादन समय कम हो जाएगा।",
+    "input_language": "Hindi",
+    "expected_meaning_in_english": "Creating a new index in the database will reduce the execution time of search queries.",
+    "category": "domain_specific",
+    "difficulty_level": "hard",
+    "intent": "optimize_database",
+    "keywords": ["database", "index", "reduce", "query", "time"],
+    "acceptable_variations": [
+      "Creating a database index will make search queries run faster.",
+      "Adding a new index to the database will lower query execution time.",
+      "If you build an index in the database, searches will take less time."
+    ]
+  },
+  {
+    "id": "tc_20",
+    "input_text": "ಸರ್ವರ್ ಕಾನ್ಫಿಗರೇಶನ್ ದೋಷದಿಂದಾಗಿ ಡೇಟಾಬೇಸ್ ಸಂಪರ್ಕ ಕಡಿತಗೊಂಡಿದೆ.",
+    "input_language": "Kannada",
+    "expected_meaning_in_english": "The database connection has been disconnected due to a server configuration error.",
+    "category": "domain_specific",
+    "difficulty_level": "hard",
+    "intent": "report_database_disconnect",
+    "keywords": ["database", "connection", "disconnected", "server", "configuration", "error"],
+    "acceptable_variations": [
+      "A server configuration issue has disconnected the database.",
+      "The database connection was lost due to a server configuration mistake.",
+      "Server config errors caused the database to disconnect."
+    ]
+  },
+  {
+    "id": "tc_21",
+    "input_text": "The government has announced a subsidy on solar panels for agricultural tube wells.",
+    "input_language": "English",
+    "expected_meaning_in_english": "The government has announced a subsidy on solar panels for agricultural tube wells.",
+    "category": "domain_specific",
+    "difficulty_level": "medium",
+    "intent": "query_solar_subsidy",
+    "keywords": ["subsidy", "solar", "panels", "agricultural", "wells"],
+    "acceptable_variations": [
+      "The government announced solar panel subsidies for farm tube wells.",
+      "Farmers will get a subsidy on solar panels for agricultural wells.",
+      "Subsidies have been declared for agricultural solar panels."
+    ]
+  },
+  {
+    "id": "tc_22",
+    "input_text": "ब्याज दर में कटौती के बाद गृह ऋण की मासिक किस्त (EMI) कितनी कम होगी?",
+    "input_language": "Hindi",
+    "expected_meaning_in_english": "How much will the monthly installment (EMI) of the home loan decrease after the interest rate cut?",
+    "category": "domain_specific",
+    "difficulty_level": "medium",
+    "intent": "calculate_loan_emi",
+    "keywords": ["emi", "decrease", "interest", "rate", "cut"],
+    "acceptable_variations": [
+      "How much will my home loan monthly EMI drop after the interest rate reduction?",
+      "What is the new lower home loan monthly payment following the interest rate cut?",
+      "By how much does the monthly home loan installment drop with the interest cut?"
+    ]
+  },
+  {
+    "id": "tc_23",
+    "input_text": "ದ್ವಿಪಕ್ಷೀಯ ತೆರಿಗೆ ಒಪ್ಪಂದದ ಅಡಿಯಲ್ಲಿ ಟಿಡಿಎಸ್ ವಿನಾಯಿತಿ ಪಡೆಯುವುದು ಹೇಗೆ?",
+    "input_language": "Kannada",
+    "expected_meaning_in_english": "How to get TDS exemption under the bilateral tax treaty?",
+    "category": "domain_specific",
+    "difficulty_level": "hard",
+    "intent": "query_tds_exemption",
+    "keywords": ["tds", "exemption", "bilateral", "tax", "treaty"],
+    "acceptable_variations": [
+      "What is the process to claim TDS exemption under the bilateral tax treaty?",
+      "How can I obtain a tax deduction at source exemption through the bilateral tax agreement?",
+      "How do I apply for TDS relief under the bilateral tax treaty?"
+    ]
+  },
+  {
+    "id": "tc_24",
+    "input_text": "You need to enable multi-factor authentication (MFA) to prevent unauthorized access to the admin portal.",
+    "input_language": "English",
+    "expected_meaning_in_english": "You need to enable multi-factor authentication (MFA) to prevent unauthorized access to the admin portal.",
+    "category": "domain_specific",
+    "difficulty_level": "medium",
+    "intent": "enable_mfa",
+    "keywords": ["multi-factor", "authentication", "mfa", "prevent", "unauthorized"],
+    "acceptable_variations": [
+      "You must turn on MFA to prevent unauthorized entry to the admin portal.",
+      "To secure the administrator console, enable multi-factor authentication.",
+      "Multi-factor authentication (MFA) must be set up to avoid unauthorized portal access."
+    ]
+  },
+  {
+    "id": "tc_25",
+    "input_text": "That new update is absolute fire, but it drains my battery like crazy.",
+    "input_language": "English",
+    "expected_meaning_in_english": "That new software update is extremely good, but it drains the battery very quickly.",
+    "category": "slang",
+    "difficulty_level": "easy",
+    "intent": "complain_battery_drain",
+    "keywords": ["update", "fire", "battery", "drains", "quickly"],
+    "acceptable_variations": [
+      "The new software update is amazing, but it uses up the battery too fast.",
+      "Although the update is excellent, it is draining the battery extremely fast.",
+      "That new update is really cool, but it eats my battery like crazy."
+    ]
+  },
+  {
+    "id": "tc_26",
+    "input_text": "क्या फालतू बकवास कर रहा है, काम की बात बोल ना!",
+    "input_language": "Hindi",
+    "expected_meaning_in_english": "What useless nonsense are you talking? Speak to the point!",
+    "category": "slang",
+    "difficulty_level": "easy",
+    "intent": "express_frustration",
+    "keywords": ["nonsense", "rubbish", "talking", "point"],
+    "acceptable_variations": [
+      "Stop talking about useless things and get to the point.",
+      "Cut the nonsense and talk about the work at hand.",
+      "What rubbish is this? Speak only about important things."
+    ]
+  },
+  {
+    "id": "tc_27",
+    "input_text": "ಏನೋ ಗುರು, ಅವನಿಗೆ ತಲೆ ಕೆಟ್ಟೋಗಿದೆ ಅನ್ಸುತ್ತೆ, ಸುಮ್ನೆ ತಲೆ ತಿಂದ್ಬಿಟ್ಟ.",
+    "input_language": "Kannada",
+    "expected_meaning_in_english": "No idea mate, it seems he has lost his mind, he just annoyed me completely for no reason.",
+    "category": "slang",
+    "difficulty_level": "medium",
+    "intent": "complain_annoyance",
+    "keywords": ["lost", "mind", "annoyed", "completely", "reason"],
+    "acceptable_variations": [
+      "I think he has gone crazy, he just irritated me completely.",
+      "He has lost his head and just wasted my time.",
+      "He seems out of his mind and completely got on my nerves."
+    ]
+  },
+  {
+    "id": "tc_28",
+    "input_text": "अरे भाई, जरा हाथ बंटाना, यह काम अकेले नहीं होने वाला।",
+    "input_language": "Hindi",
+    "expected_meaning_in_english": "Hey brother, please give me a hand, this task cannot be done alone.",
+    "category": "informal",
+    "difficulty_level": "easy",
+    "intent": "ask_for_help",
+    "keywords": ["brother", "hand", "task", "alone"],
+    "acceptable_variations": [
+      "Hey brother, help me out, I can't do this job by myself.",
+      "Give me a hand, mate, this project is too big for one person.",
+      "Please assist me, this is not a one-person job."
+    ]
+  },
+  {
+    "id": "tc_29",
+    "input_text": "ನಮ್ ಏರಿಯಾದಲ್ಲಿ ಸಿಕ್ಕಾಪಟ್ಟೆ ಟ್ರಾಫಿಕ್ ಇರುತ್ತೆ, ಬೇಗ ಹೊರಡು.",
+    "input_language": "Kannada",
+    "expected_meaning_in_english": "There is a massive amount of traffic in our area, so leave early.",
+    "category": "slang",
+    "difficulty_level": "easy",
+    "intent": "advise_traffic_delay",
+    "keywords": ["massive", "traffic", "leave", "early"],
+    "acceptable_variations": [
+      "Leave early because there is a huge traffic jam in our area.",
+      "Our neighborhood has heavy traffic, so make sure to start early.",
+      "Traffic is terrible around here, start early."
+    ]
+  },
+  {
+    "id": "tc_30",
+    "input_text": "I'm totally swamped with work right now, let's catch up later tonight.",
+    "input_language": "English",
+    "expected_meaning_in_english": "I am extremely busy with work at the moment, let us meet or talk later tonight.",
+    "category": "informal",
+    "difficulty_level": "easy",
+    "intent": "reschedule_meeting",
+    "keywords": ["busy", "work", "meet", "talk", "tonight"],
+    "acceptable_variations": [
+      "I am swamped with work right now, let's catch up later tonight.",
+      "I have too much work today, can we speak later tonight?",
+      "Completely tied up with work, let's connect tonight instead."
+    ]
+  },
+  {
+    "id": "tc_31",
+    "input_text": "जुगाड़ करके काम चला लो, अभी नया बजट नहीं है।",
+    "input_language": "Hindi",
+    "expected_meaning_in_english": "Manage the situation with some temporary workaround or hack, as there is no new budget right now.",
+    "category": "slang",
+    "difficulty_level": "medium",
+    "intent": "suggest_workaround",
+    "keywords": ["workaround", "hack", "manage", "budget"],
+    "acceptable_variations": [
+      "Just use a temporary fix since there is no new budget available yet.",
+      "Make do with a quick hack, we don't have a new budget.",
+      "Find a workaround for now, as we don't have funds currently."
+    ]
+  },
+  {
+    "id": "tc_32",
+    "input_text": "ಅವನ ಹತ್ರ ಸದ್ಯಕ್ಕೆ ಯಾವುದೇ ಜುಗಾಡ್ ಇಲ್ಲ, ನಾವೇ ಏನಾದ್ರೂ ಪ್ಲಾನ್ ಮಾಡಬೇಕು.",
+    "input_language": "Kannada",
+    "expected_meaning_in_english": "He doesn't have any workaround or hack at the moment, we need to plan something ourselves.",
+    "category": "slang",
+    "difficulty_level": "medium",
+    "intent": "seek_workaround",
+    "keywords": ["workaround", "hack", "no", "plan", "ourselves"],
+    "acceptable_variations": [
+      "He has no solution right now, we have to make our own plan.",
+      "He doesn't have a quick hack, we must figure it out ourselves.",
+      "Since he has no workaround, let's draw up our own plan."
+    ]
+  },
+  {
+    "id": "tc_33",
+    "input_text": "अरे यार, उसने तो ऐन वक्त पर चूना लगा दिया।",
+    "input_language": "Hindi",
+    "expected_meaning_in_english": "Oh friend, he cheated or duped me at the last minute.",
+    "category": "slang",
+    "difficulty_level": "hard",
+    "intent": "report_scam",
+    "keywords": ["friend", "cheated", "duped", "last", "minute"],
+    "acceptable_variations": [
+      "Oh friend, he tricked me at the eleventh hour.",
+      "My friend, he ended up duping me at the very last second.",
+      "He cheated me right at the end, buddy."
+    ]
+  },
+  {
+    "id": "tc_34",
+    "input_text": "ಕೊನೆ ಕ್ಷಣದಲ್ಲಿ ಕೈ ಕೊಟ್ಟರೆ ನಾನು ಎಲ್ಲಿಗೆ ಹೋಗ್ಲಿ?",
+    "input_language": "Kannada",
+    "expected_meaning_in_english": "If you leave me in the lurch or let me down at the last moment, where should I go?",
+    "category": "informal",
+    "difficulty_level": "medium",
+    "intent": "express_helplessness",
+    "keywords": ["lurch", "let", "down", "last", "moment", "where"],
+    "acceptable_variations": [
+      "If you bail on me at the last minute, where do I go?",
+      "Where will I turn if you desert me at the end?",
+      "If you let me down at the last second, I have nowhere to go."
+    ]
+  },
+  {
+    "id": "tc_35",
+    "input_text": "Don't spill the beans about the surprise party, she has no clue.",
+    "input_language": "English",
+    "expected_meaning_in_english": "Do not reveal the secret about the surprise party, she does not know anything about it.",
+    "category": "slang",
+    "difficulty_level": "easy",
+    "intent": "keep_secret",
+    "keywords": ["reveal", "secret", "surprise", "party", "clue"],
+    "acceptable_variations": [
+      "Keep the surprise party a secret, she has no idea.",
+      "Don't let the cat out of the bag, she doesn't suspect a thing.",
+      "Do not spill the beans about the party, she is completely unaware."
+    ]
+  },
+  {
+    "id": "tc_36",
+    "input_text": "हवा आने दे भाई, ज्यादा दिमाग मत चाट।",
+    "input_language": "Hindi",
+    "expected_meaning_in_english": "Go away and leave me alone, do not annoy me too much.",
+    "category": "slang",
+    "difficulty_level": "easy",
+    "intent": "dismiss_person",
+    "keywords": ["away", "leave", "alone", "annoy"],
+    "acceptable_variations": [
+      "Get lost and stop bothering me.",
+      "Go away, do not irritate me anymore.",
+      "Leave me alone and don't bug me."
+    ]
+  },
+  {
+    "id": "tc_37",
+    "input_text": "लोहे के चने चबाना पड़ सकता है इस इंटरव्यू को निकालने के लिए।",
+    "input_language": "Hindi",
+    "expected_meaning_in_english": "One might have to perform an extremely difficult task to clear this interview.",
+    "category": "informal",
+    "difficulty_level": "hard",
+    "intent": "describe_difficulty",
+    "keywords": ["extremely", "difficult", "task", "clear", "interview"],
+    "acceptable_variations": [
+      "Passing this interview is going to be a huge challenge.",
+      "You will have to work incredibly hard to pass this interview.",
+      "Clearing this interview will be a very tough nut to crack."
+    ]
+  },
+  {
+    "id": "tc_38",
+    "input_text": "ಅವನು ಕೈ ತೊಳೆದುಕೊಂಡು ಬಿಟ್ಟಿದ್ದಾನೆ, ಇನ್ನು ಅವನಿಂದ ಏನೂ ನಿರೀಕ್ಷಿಸಬೇಡ.",
+    "input_language": "Kannada",
+    "expected_meaning_in_english": "He has completely washed his hands of the matter, do not expect anything from him anymore.",
+    "category": "informal",
+    "difficulty_level": "hard",
+    "intent": "disclaim_responsibility",
+    "keywords": ["washed", "hands", "matter", "expect", "anymore"],
+    "acceptable_variations": [
+      "He has completely detached himself from this, do not look to him for help.",
+      "Do not expect anything from him; he has washed his hands of the whole thing.",
+      "He is done with this issue, so don't expect his involvement anymore."
+    ]
+  },
+  {
+    "id": "tc_39",
+    "input_text": "The lead developer decided to build a lead shield for the experiment.",
+    "input_language": "English",
+    "expected_meaning_in_english": "The main developer decided to construct a protective metal shield made of lead for the experiment.",
+    "category": "general",
+    "difficulty_level": "hard",
+    "intent": "describe_experiment",
+    "keywords": ["main", "developer", "construct", "shield", "lead"],
+    "acceptable_variations": [
+      "The lead programmer constructed a lead barrier for the trial.",
+      "The chief dev decided to build a lead shield for the experiment.",
+      "The primary developer made a lead shield for this experiment."
+    ]
+  },
+  {
+    "id": "tc_40",
+    "input_text": "सोने से पहले सोने की अंगूठी अलमारी में रख देना।",
+    "input_language": "Hindi",
+    "expected_meaning_in_english": "Put the gold ring in the cupboard before going to sleep.",
+    "category": "general",
+    "difficulty_level": "hard",
+    "intent": "remind_safety",
+    "keywords": ["gold", "ring", "cupboard", "sleep"],
+    "acceptable_variations": [
+      "Before you go to bed, place the gold ring in the closet.",
+      "Lock the gold ring in the cupboard before sleeping.",
+      "Store the golden ring in the cabinet before turning in."
+    ]
+  },
+  {
+    "id": "tc_41",
+    "input_text": "ಹಣ್ಣು ಹಣ್ಣಾದ ಮುದುಕ ಹಣ್ಣು ಮಾರಲು ಬಂದಿದ್ದ.",
+    "input_language": "Kannada",
+    "expected_meaning_in_english": "The very old and frail elderly man had come to sell fruits.",
+    "category": "general",
+    "difficulty_level": "hard",
+    "intent": "describe_vendor",
+    "keywords": ["old", "frail", "elderly", "sell", "fruits"],
+    "acceptable_variations": [
+      "A weak, elderly man had come by to sell fruits.",
+      "The very old man came over to sell some fruit.",
+      "A frail old gentleman arrived to sell fresh fruit."
+    ]
+  },
+  {
+    "id": "tc_42",
+    "input_text": "Time flies like an arrow, but fruit flies like a banana.",
+    "input_language": "English",
+    "expected_meaning_in_english": "Time passes very quickly, whereas insects that feed on fruit are attracted to bananas.",
+    "category": "general",
+    "difficulty_level": "hard",
+    "intent": "recite_wordplay",
+    "keywords": ["time", "quickly", "insects", "fruit", "attracted", "banana"],
+    "acceptable_variations": [
+      "Time passes rapidly like an arrow, but fruit-flies love bananas.",
+      "While time passes swiftly, fruit-feeding bugs are fond of bananas.",
+      "Time flies fast, but fruit bugs like bananas."
+    ]
+  },
+  {
+    "id": "tc_43",
+    "input_text": "उन्हें पुलिस को देखकर ९ दो ११ होना पड़ा।",
+    "input_language": "Hindi",
+    "expected_meaning_in_english": "They had to flee or run away upon seeing the police.",
+    "category": "informal",
+    "difficulty_level": "medium",
+    "intent": "report_fleeing",
+    "keywords": ["flee", "run", "away", "police"],
+    "acceptable_variations": [
+      "They had to bolt the moment they saw the cops.",
+      "They ran away as soon as the police arrived.",
+      "On seeing the police, they took to their heels."
+    ]
+  },
+  {
+    "id": "tc_44",
+    "input_text": "ಅವಳು ಕಣ್ಣು ಮಿಟುಕಿಸುವುದರೊಳಗೆ ಕಣ್ಮರೆಯಾದಳು.",
+    "input_language": "Kannada",
+    "expected_meaning_in_english": "She vanished or disappeared in the blink of an eye.",
+    "category": "general",
+    "difficulty_level": "medium",
+    "intent": "describe_vanishing",
+    "keywords": ["vanished", "disappeared", "blink", "eye"],
+    "acceptable_variations": [
+      "She was gone in the blink of an eye.",
+      "She disappeared before anyone could blink.",
+      "She vanished in an instant."
+    ]
+  },
+  {
+    "id": "tc_45",
+    "input_text": "We must stand together and table the motion before they table our concerns.",
+    "input_language": "English",
+    "expected_meaning_in_english": "We must unite and formally submit the motion for discussion before they postpone or shelve our concerns.",
+    "category": "formal",
+    "difficulty_level": "hard",
+    "intent": "discuss_agenda",
+    "keywords": ["submit", "motion", "discussion", "postpone", "shelve", "concerns"],
+    "acceptable_variations": [
+      "We must present the motion before they put off our issues.",
+      "We have to introduce the proposal before they shelve our concerns.",
+      "Let's table the topic before they dismiss our worries."
+    ]
+  },
+  {
+    "id": "tc_46",
+    "input_text": "घड़ों पानी पड़ना मुहावरे का सही प्रयोग करो।",
+    "input_language": "Hindi",
+    "expected_meaning_in_english": "Use the idiom 'to feel extremely ashamed or embarrassed' correctly.",
+    "category": "formal",
+    "difficulty_level": "hard",
+    "intent": "explain_idiom",
+    "keywords": ["idiom", "ashamed", "embarrassed", "correctly"],
+    "acceptable_variations": [
+      "Use the idiom meaning 'to feel highly embarrassed' in a proper sentence.",
+      "Correctly apply the idiom that represents feeling deeply ashamed.",
+      "Use the idiom for feeling extremely embarrassed in the correct way."
+    ]
+  },
+  {
+    "id": "tc_47",
+    "input_text": "ಕೆಸರಿನಲ್ಲಿ ಕಮಲ ಅರಳಿದಂತೆ ಅವನ ಜೀವನ ಬದಲಾಯಿತು.",
+    "input_language": "Kannada",
+    "expected_meaning_in_english": "His life transformed dramatically, like a lotus blooming in the mud, rising above adversity.",
+    "category": "general",
+    "difficulty_level": "medium",
+    "intent": "describe_transformation",
+    "keywords": ["life", "transformed", "lotus", "mud", "adversity"],
+    "acceptable_variations": [
+      "His life changed completely, similar to a lotus blooming in muddy water.",
+      "Overcoming hardship, his life transformed like a lotus in the mire.",
+      "He rose above adversity, changing his life like a lotus in mud."
+    ]
+  },
+  {
+    "id": "tc_48",
+    "input_text": "The bank of the river is far from the bank where I keep my money.",
+    "input_language": "English",
+    "expected_meaning_in_english": "The edge of the river is located far away from the financial institution where I keep my savings.",
+    "category": "general",
+    "difficulty_level": "easy",
+    "intent": "describe_geography",
+    "keywords": ["edge", "river", "far", "financial", "institution", "savings"],
+    "acceptable_variations": [
+      "The riverbank is quite far from the financial bank where my funds are.",
+      "The river edge is nowhere near the bank holding my money.",
+      "The side of the river is far from the bank where I keep my cash."
+    ]
+  },
+  {
+    "id": "tc_49",
+    "input_text": "Could you please clarify the terms and conditions outlined in section 4 of the contract?",
+    "input_language": "English",
+    "expected_meaning_in_english": "Could you please clarify the terms and conditions outlined in section 4 of the contract?",
+    "category": "formal",
+    "difficulty_level": "easy",
+    "intent": "request_contract_clarification",
+    "keywords": ["clarify", "terms", "conditions", "section", "4", "contract"],
+    "acceptable_variations": [
+      "Could you explain the terms in section 4 of the agreement?",
+      "Please clarify the contract conditions in clause 4.",
+      "Can you explain the contract rules listed in part four?"
+    ]
+  },
+  {
+    "id": "tc_50",
+    "input_text": "कृपया ध्यान दें कि कल सुबह ९ बजे से १२ बजे तक बिजली आपूर्ति बाधित रहेगी।",
+    "input_language": "Hindi",
+    "expected_meaning_in_english": "Please note that the power supply will be disrupted tomorrow from 9 AM to 12 PM.",
+    "category": "formal",
+    "difficulty_level": "easy",
+    "intent": "notify_power_outage",
+    "keywords": ["power", "supply", "disrupted", "tomorrow", "9", "12"],
+    "acceptable_variations": [
+      "Note that the power will be shut off tomorrow from 9:00 AM to noon.",
+      "Please be aware that electricity will be cut tomorrow between 9 AM and 12 PM.",
+      "Power outages will occur tomorrow from 9 AM to 12 PM."
+    ]
+  },
+  {
+    "id": "tc_51",
+    "input_text": "ಮಹಾನಗರ ಪಾಲಿಕೆಯು ಕಸ ವಿಲೇವಾರಿಗಾಗಿ ಹೊಸ ನಿಯಮಗಳನ್ನು ಜಾರಿಗೆ ತಂದಿದೆ.",
+    "input_language": "Kannada",
+    "expected_meaning_in_english": "The municipal corporation has implemented new regulations for garbage disposal.",
+    "category": "formal",
+    "difficulty_level": "medium",
+    "intent": "announce_waste_policy",
+    "keywords": ["municipal", "corporation", "regulations", "garbage", "disposal"],
+    "acceptable_variations": [
+      "The city municipality has rolled out new waste management rules.",
+      "New rules for trash disposal have been launched by the municipal body.",
+      "The city council has set new waste disposal guidelines."
+    ]
+  },
+  {
+    "id": "tc_52",
+    "input_text": "The library offers access to millions of academic journals and digital resources.",
+    "input_language": "English",
+    "expected_meaning_in_english": "The library offers access to millions of academic journals and digital resources.",
+    "category": "general",
+    "difficulty_level": "easy",
+    "intent": "describe_library_resources",
+    "keywords": ["library", "academic", "journals", "digital", "resources"],
+    "acceptable_variations": [
+      "The library provides access to many scholarly papers and electronic resources.",
+      "You can access millions of academic publications and online resources at the library.",
+      "The archive has millions of digital files and research journals."
+    ]
+  },
+  {
+    "id": "tc_53",
+    "input_text": "योग और ध्यान करने से मानसिक तनाव कम होता है और एकाग्रता बढ़ती है।",
+    "input_language": "Hindi",
+    "expected_meaning_in_english": "Practicing yoga and meditation reduces mental stress and improves concentration.",
+    "category": "general",
+    "difficulty_level": "easy",
+    "intent": "explain_yoga_benefits",
+    "keywords": ["practicing", "yoga", "meditation", "stress", "concentration"],
+    "acceptable_variations": [
+      "Doing yoga and meditating lowers stress and boosts focus.",
+      "Mental tension is reduced and concentration is improved by yoga and meditation.",
+      "Yoga practice and meditation ease stress and enhance focus."
+    ]
+  },
+  {
+    "id": "tc_54",
+    "input_text": "ನಿಸರ್ಗದ ಸೌಂದರ್ಯವನ್ನು ಆಸ್ವಾದಿಸಲು ಕೊಡಗಿಗೆ ಭೇಟಿ ನೀಡಿ.",
+    "input_language": "Kannada",
+    "expected_meaning_in_english": "Visit Coorg/Kodagu to enjoy the scenic beauty of nature.",
+    "category": "general",
+    "difficulty_level": "easy",
+    "intent": "promote_tourism",
+    "keywords": ["visit", "coorg", "kodagu", "scenic", "beauty"],
+    "acceptable_variations": [
+      "Travel to Coorg to appreciate its natural landscapes.",
+      "Visit Kodagu to enjoy the gorgeous scenery of nature.",
+      "Go to Coorg to witness the beautiful natural environment."
+    ]
+  },
+  {
+    "id": "tc_55",
+    "input_text": "mera acount blok ho gaya hai, unblock kese kare?",
+    "input_language": "Mixed",
+    "expected_meaning_in_english": "My account has been blocked, how do I unblock it?",
+    "category": "mixed_language",
+    "difficulty_level": "easy",
+    "intent": "unblock_account",
+    "keywords": ["account", "blocked", "unblock", "how"],
+    "acceptable_variations": [
+      "My account is locked, how can I activate it?",
+      "How do I unblock my blocked account?",
+      "What is the way to unblock my account?"
+    ]
+  },
+  {
+    "id": "tc_56",
+    "input_text": "namma order barlilla, enu problem eega?",
+    "input_language": "Kannada",
+    "expected_meaning_in_english": "Our order has not arrived, what is the problem now?",
+    "category": "informal",
+    "difficulty_level": "medium",
+    "intent": "check_order_status",
+    "keywords": ["order", "not", "arrived", "problem"],
+    "acceptable_variations": [
+      "My order hasn't reached me, what is the issue?",
+      "Why has my order not arrived yet?",
+      "What is the problem, my order hasn't been delivered?"
+    ]
+  },
+  {
+    "id": "tc_57",
+    "input_text": "bro refund kab milega yaar pls check karke batao na",
+    "input_language": "Mixed",
+    "expected_meaning_in_english": "Brother, when will I get the refund? Please check and tell me.",
+    "category": "mixed_language",
+    "difficulty_level": "easy",
+    "intent": "check_refund_status",
+    "keywords": ["refund", "when", "please", "check"],
+    "acceptable_variations": [
+      "When will my refund be processed? Please let me know.",
+      "Can you please check and tell me when I will receive the refund?",
+      "Please check my refund status, brother."
+    ]
+  },
+  {
+    "id": "tc_58",
+    "input_text": "krpya pan card upload kijiye verfication ke liye.",
+    "input_language": "Hindi",
+    "expected_meaning_in_english": "Please upload your PAN card for verification.",
+    "category": "formal",
+    "difficulty_level": "easy",
+    "intent": "submit_pan_card",
+    "keywords": ["upload", "pan", "card", "verification"],
+    "acceptable_variations": [
+      "Kindly submit your PAN card to verify your identity.",
+      "Please upload the PAN card document for the verification process.",
+      "You need to submit your PAN card for verification."
+    ]
+  },
+  {
+    "id": "tc_59",
+    "input_text": "yenu guru idu, payment processing yelli nithide?",
+    "input_language": "Kannada",
+    "expected_meaning_in_english": "What is this, dude? Where has the payment processing stopped?",
+    "category": "slang",
+    "difficulty_level": "medium",
+    "intent": "track_payment_failure",
+    "keywords": ["payment", "processing", "stopped", "where"],
+    "acceptable_variations": [
+      "What's going on, buddy? Where is the payment stuck?",
+      "Where did the payment processing halt, mate?",
+      "Dude, where has the payment stopped in processing?"
+    ]
+  },
+  {
+    "id": "tc_60",
+    "input_text": "passwrd reset link kaam nhi kr rha h error aa rha",
+    "input_language": "Mixed",
+    "expected_meaning_in_english": "The password reset link is not working, an error is occurring.",
+    "category": "mixed_language",
+    "difficulty_level": "easy",
+    "intent": "reset_password",
+    "keywords": ["password", "reset", "link", "not", "working", "error"],
+    "acceptable_variations": [
+      "I am getting an error because the password reset link does not work.",
+      "The link to reset password is broken, it shows an error.",
+      "The password reset URL is not functional and displays an error."
+    ]
+  },
+  {
+    "id": "tc_61",
+    "input_text": "baddi dara kammi agidya home loan ge eega?",
+    "input_language": "Kannada",
+    "expected_meaning_in_english": "Has the interest rate reduced for the home loan now?",
+    "category": "domain_specific",
+    "difficulty_level": "medium",
+    "intent": "query_loan_interest",
+    "keywords": ["interest", "rate", "reduced", "home", "loan"],
+    "acceptable_variations": [
+      "Did the home loan interest rate decrease recently?",
+      "Is there a reduction in the home loan interest rate now?",
+      "Has the interest rate on home loans gone down?"
+    ]
+  },
+  {
+    "id": "tc_62",
+    "input_text": "paisa fas gaya yaar transection fail dikha raha hai",
+    "input_language": "Hindi",
+    "expected_meaning_in_english": "My money is stuck, buddy, the transaction status is showing as failed.",
+    "category": "slang",
+    "difficulty_level": "easy",
+    "intent": "report_failed_transaction",
+    "keywords": ["money", "stuck", "transaction", "failed"],
+    "acceptable_variations": [
+      "My funds are stuck since the transaction has failed, friend.",
+      "The payment failed and my money is trapped, dude.",
+      "My money is caught in a failed transaction status."
+    ]
+  },
+  {
+    "id": "tc_63",
+    "input_text": "plz transfr money to my frnd urgntly, swift code kya tha?",
+    "input_language": "Mixed",
+    "expected_meaning_in_english": "Please transfer money to my friend urgently; what was the SWIFT code?",
+    "category": "mixed_language",
+    "difficulty_level": "medium",
+    "intent": "initiate_wire_transfer",
+    "keywords": ["transfer", "money", "friend", "swift", "code"],
+    "acceptable_variations": [
+      "What was the SWIFT code? I need to send funds to my friend immediately.",
+      "Send money to my friend urgently, please provide the SWIFT code.",
+      "What is the SWIFT code for transferring money to my friend urgently?"
+    ]
+  },
+  {
+    "id": "tc_64",
+    "input_text": "yaavaga nimma customr care number live aagutte?",
+    "input_language": "Kannada",
+    "expected_meaning_in_english": "When will your customer care number be active or live?",
+    "category": "informal",
+    "difficulty_level": "easy",
+    "intent": "contact_support",
+    "keywords": ["customer", "care", "number", "live", "when"],
+    "acceptable_variations": [
+      "At what time will your support number be online?",
+      "When can we reach your customer support phone line live?",
+      "When does your customer service line open?"
+    ]
+  },
+  {
+    "id": "tc_65",
+    "input_text": "duble taxation avodance agreement (DTAA) ke niyam kya hain?",
+    "input_language": "Hindi",
+    "expected_meaning_in_english": "What are the rules of the Double Taxation Avoidance Agreement (DTAA)?",
+    "category": "domain_specific",
+    "difficulty_level": "hard",
+    "intent": "query_tax_agreement",
+    "keywords": ["double", "taxation", "avoidance", "agreement", "rules"],
+    "acceptable_variations": [
+      "What is the regulation under the Double Tax Avoidance Treaty?",
+      "Can you explain the rules for DTAA?",
+      "What guidelines govern the Double Taxation Avoidance Agreement?"
+    ]
+  },
+  {
+    "id": "tc_66",
+    "input_text": "site hang ho rhi h bro bill pay krte vkt load hi ni le rha",
+    "input_language": "Mixed",
+    "expected_meaning_in_english": "The website is hanging, brother, it is not loading at all while paying the bill.",
+    "category": "mixed_language",
+    "difficulty_level": "medium",
+    "intent": "report_payment_ui_error",
+    "keywords": ["website", "hanging", "not", "loading", "paying", "bill"],
+    "acceptable_variations": [
+      "The bill payment page is freezing and not loading, brother.",
+      "The site hung up and won't load during bill payment.",
+      "While trying to pay the bill, the webpage froze and failed to load."
+    ]
+  },
+  {
+    "id": "tc_67",
+    "input_text": "bengaluru nalli male eega tumba jasti ideya?",
+    "input_language": "Kannada",
+    "expected_meaning_in_english": "Is the rain very heavy in Bengaluru right now?",
+    "category": "general",
+    "difficulty_level": "easy",
+    "intent": "check_weather",
+    "keywords": ["rain", "heavy", "bengaluru", "now"],
+    "acceptable_variations": [
+      "Is it raining heavily in Bangalore at the moment?",
+      "How severe is the rain in Bengaluru right now?",
+      "Is Bangalore experiencing heavy rainfall currently?"
+    ]
+  },
+  {
+    "id": "tc_68",
+    "input_text": "mujhe techical support team se bat krva do jaldi.",
+    "input_language": "Hindi",
+    "expected_meaning_in_english": "Connect me to the technical support team quickly.",
+    "category": "informal",
+    "difficulty_level": "easy",
+    "intent": "contact_support",
+    "keywords": ["technical", "support", "team", "quickly", "connect"],
+    "acceptable_variations": [
+      "Please put me through to the tech support team immediately.",
+      "I need to speak with the technical help desk team fast.",
+      "Let me talk to technical support staff as soon as possible."
+    ]
+  },
+  {
+    "id": "tc_69",
+    "input_text": "kyc document upload fail ho rha h size limit ky h?",
+    "input_language": "Mixed",
+    "expected_meaning_in_english": "The KYC document upload is failing, what is the size limit?",
+    "category": "mixed_language",
+    "difficulty_level": "medium",
+    "intent": "submit_kyc_documents",
+    "keywords": ["kyc", "document", "upload", "failing", "size", "limit"],
+    "acceptable_variations": [
+      "What is the maximum file size for KYC upload since it keeps failing?",
+      "The upload of my KYC papers failed, please tell me the size limit.",
+      "Why is my KYC document failing to upload, and what's the size restriction?"
+    ]
+  }
+]
